@@ -1,7 +1,5 @@
 package advent
 
-import "core:fmt"
-
 day_3_p1 :: proc(input: []string) -> int {
 	Corner_Vectors :: [4][2]int{{0, 0}, {0, 1}, {1, 0}, {1, 1}}
 
