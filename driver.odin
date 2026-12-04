@@ -3,7 +3,6 @@ package advent
 import "core:fmt"
 import "core:os"
 import "core:strings"
-import "core:time"
 
 main :: proc() {
 	input := get_input_lines()

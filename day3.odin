@@ -25,7 +25,7 @@ day_3_p1 :: proc(input: []string) -> int {
 	result := 0
 
 	for row, i in input {
-		for cell, j in row {
+		for j in 0 ..< len(row) {
 			for size in 1 ..< max_size {
 				result += 1 if check_square(input, i, j, size) else 0
 			}
